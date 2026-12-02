@@ -1,0 +1,24 @@
+# Apache / cPanel (Hostinger, Locaweb, etc.). Em Vercel, Netlify ou Cloudflare Pages o HTTPS já é automático.
+# 1) Depois de definir o domínio, troque SEU-DOMINIO.com.br abaixo e remova o "#" das linhas de redirecionamento.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # HTTP -> HTTPS
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://www.SEU-DOMINIO.com.br%{REQUEST_URI} [L,R=301]
+  # sem www -> com www (ou o contrário, conforme o canonical escolhido)
+  # RewriteCond %{HTTP_HOST} ^SEU-DOMINIO\.com\.br$ [NC]
+  # RewriteRule ^ https://www.SEU-DOMINIO.com.br%{REQUEST_URI} [L,R=301]
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

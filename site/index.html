@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kate Ink Tattoo | Tatuadora em Manaus – Geek, Blackwork e Pixel Art</title>
+  <meta name="description" content="Kate Ink Tattoo, tatuadora em Manaus (AM): tatuagem Geek e de anime, Blackwork, pixel art e traços delicados. Veja o portfólio e peça seu orçamento pelo WhatsApp.">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://SEU-DOMINIO.com.br/">
+
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Kate Ink Tattoo">
+  <meta property="og:title" content="Kate Ink Tattoo | Tatuadora em Manaus – Geek, Blackwork e Pixel Art">
+  <meta property="og:description" content="Tatuagens Geek, Blackwork e delicadas em Manaus. Veja o portfólio da Kate Barbosa e peça seu orçamento pelo WhatsApp.">
+  <meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+  <meta property="og:image" content="https://SEU-DOMINIO.com.br/assets/images/branding/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kate Ink Tattoo — tatuagens Geek, Blackwork e delicadas em Manaus">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kate Ink Tattoo | Tatuadora em Manaus">
+  <meta name="twitter:description" content="Tatuagens Geek, Blackwork, pixel art e delicadas. Peça seu orçamento pelo WhatsApp.">
+  <meta name="twitter:image" content="https://SEU-DOMINIO.com.br/assets/images/branding/og-image.jpg">
+
+  <link rel="icon" href="assets/images/branding/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/images/branding/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/branding/apple-touch-icon.png">
+
+  <!-- Ativa o modo com JavaScript antes da primeira pintura (evita "pisca" do conteúdo) -->
+  <script>
+    (function (d) {
+      var c = d.documentElement.classList;
+      c.remove('no-js'); c.add('js');
+      try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('reduced'); } catch (e) {}
+      if (!('IntersectionObserver' in window)) c.add('no-io');
+      if (!c.contains('reduced')) c.add('intro-lock');
+      // Segurança: se algo travar, o conteúdo principal nunca fica preso atrás da abertura.
+      setTimeout(function () { if (!window.__kateReady) c.add('intro-failsafe'); }, 9000);
+    })(document);
+  </script>
+
+  <link rel="preload" href="assets/fonts/anton-latin.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/videos/abertura-poster.webp" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Silkscreen: fonte pixel usada só em pequenos rótulos (opcional; há fallback monoespaçado) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TattooParlor",
+    "@id": "https://SEU-DOMINIO.com.br/#negocio",
+    "name": "Kate Ink Tattoo",
+    "description": "Tatuagens Geek, Blackwork, pixel art e delicadas em Manaus, com a tatuadora Kate Barbosa.",
+    "url": "https://SEU-DOMINIO.com.br/",
+    "image": "https://SEU-DOMINIO.com.br/assets/images/branding/og-image.jpg",
+    "telephone": "+55 92 99209-8551",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Pedro Teixeira, 351 - Dom Pedro",
+      "addressLocality": "Manaus",
+      "addressRegion": "AM",
+      "postalCode": "69040-000",
+      "addressCountry": "BR"
+    },
+    "hasMap": "https://www.google.com/maps/dir//Kate+Ink+Tattoo,+Av.+Pedro+Teixeira,+351+-+Dom+Pedro,+Manaus+-+AM,+69040-000/@-3.04012,-59.9681458,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x926c11151850c419:0xd5375969aa0b38b0!2m2!1d-60.0414623!2d-3.0893882?hl=pt-BR",
+    "sameAs": ["https://www.instagram.com/kateb.ink/"],
+    "founder": { "@type": "Person", "name": "Kate Barbosa" }
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= ABERTURA (vídeo + pixels se abrindo) ================= -->
+  <div class="intro" id="intro" aria-label="Abertura do site" role="presentation">
+    <video id="introVideo" muted playsinline preload="auto" poster="assets/videos/abertura-poster.webp" disablepictureinpicture>
+      <source src="assets/videos/abertura.mp4" type="video/mp4">
+    </video>
+    <canvas id="introCanvas" aria-hidden="true"></canvas>
+    <button type="button" class="intro-btn intro-sound" id="introSound" aria-pressed="false" aria-label="Ativar som da abertura">
+      <span class="intro-ico" aria-hidden="true">♪</span><span class="intro-lbl">Som</span>
+    </button>
+    <button type="button" class="intro-btn intro-skip" id="introSkip">Pular abertura <span aria-hidden="true">▸▸</span></button>
+  </div>
+
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="header">
+    <div class="wrap header-in">
+      <a class="logo" href="#inicio" aria-label="Kate Ink Tattoo — início">
+        <span class="logo-spr" data-s="heart" data-px="3" aria-hidden="true"></span>
+        <span class="logo-txt"><b>KATE</b><i>INK</i></span>
+        <small>Tattoo</small>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio" data-spy="inicio">Início</a></li>
+          <li><a href="#estilos" data-spy="estilos">Estilos</a></li>
+          <li><a href="#portfolio" data-spy="portfolio">Portfólio</a></li>
+          <li><a href="#sobre" data-spy="sobre">Sobre a Kate</a></li>
+          <li><a href="#avaliacoes" data-spy="avaliacoes">Avaliações</a></li>
+          <li><a href="#contato" data-spy="contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--sm header-cta" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Solicitar orçamento</a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu mobile">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#estilos">Estilos</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#sobre">Sobre a Kate</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--block" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+    <p class="menu-foot"><span class="pix">Manaus – AM</span> · <a href="https://www.instagram.com/kateb.ink/" target="_blank" rel="noopener noreferrer">@kateb.ink</a></p>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio" data-spy-sec>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-floor"></div>
+        <svg class="mandala" data-rot="0.04" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="190" stroke-dasharray="2 8"/>
+          <circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="120" stroke-dasharray="1 6"/>
+          <circle cx="200" cy="200" r="70"/>
+          <path d="M200 10v380M10 200h380M65 65l270 270M335 65L65 335"/>
+          <path d="M200 50l22 22-22 22-22-22zM200 306l22 22-22 22-22-22zM50 200l22-22 22 22-22 22zM306 200l22-22 22 22-22 22z"/>
+        </svg>
+        <div class="px-field" id="pxField"></div>
+        <span class="spr hide-sm" data-s="sword" data-px="5" data-speed="-0.18" data-rot="0.03" style="left:4%;top:62%"></span>
+        <span class="spr" data-s="spark" data-px="4" data-speed="-0.3" style="left:52%;top:78%"></span>
+        <span class="spr hide-sm" data-s="skull" data-px="4" data-speed="0.22" style="right:3%;top:74%"></span>
+        <span class="spr" data-s="star" data-px="3" data-speed="0.4" style="left:45%;top:12%"></span>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hx" style="--i:0"><span class="pix">[ Press start ]</span> Tatuadora em Manaus – AM</p>
+          <h1 class="hero-h1" aria-label="Sua paixão. Sua história. Sua próxima tattoo.">
+            <span class="ln hx-line" style="--i:1"><span>Sua paixão.</span></span>
+            <span class="ln hx-line" style="--i:2"><span>Sua história.</span></span>
+            <span class="ln hx-line ln--accent" style="--i:3"><span class="glitch" data-text="Sua próxima tattoo.">Sua próxima tattoo.</span></span>
+          </h1>
+          <p class="hero-sub hx" style="--i:5">Tatuagens Geek, Blackwork e delicadas, criadas para transformar referências e histórias em arte na pele.</p>
+          <div class="hero-cta hx" style="--i:6">
+            <a class="btn" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Quero fazer minha tattoo <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#portfolio">Explorar portfólio</a>
+          </div>
+          <ul class="hero-badges hx" style="--i:7" aria-label="Destaques">
+            <li><span class="dot dot--c" aria-hidden="true"></span> 15 avaliações no Google</li>
+            <li><span class="dot dot--m" aria-hidden="true"></span> Geek · Blackwork · Pixel · Delicadas</li>
+          </ul>
+        </div>
+
+        <div class="collage hx" style="--i:4" aria-label="Trabalhos da Kate Ink Tattoo">
+          <figure class="frame f1" data-speed="0.05">
+            <span class="tag pix">Geek</span>
+            <img src="assets/images/portfolio/geek/geek-kakashi-900.webp" srcset="assets/images/portfolio/geek/geek-kakashi-480.webp 480w, assets/images/portfolio/geek/geek-kakashi-900.webp 900w, assets/images/portfolio/geek/geek-kakashi-1500.webp 1500w" sizes="(min-width:900px) 30vw, 70vw" width="2268" height="2268" alt="Tatuagem geek de Kakashi, do anime Naruto, em preto e cinza no antebraço" loading="eager" decoding="async" fetchpriority="high">
+          </figure>
+          <figure class="frame f2" data-speed="-0.08">
+            <span class="tag pix tag--c">Pixel</span>
+            <img src="assets/images/portfolio/pixel/pixel-samus-900.webp" srcset="assets/images/portfolio/pixel/pixel-samus-480.webp 480w, assets/images/portfolio/pixel/pixel-samus-900.webp 900w, assets/images/portfolio/pixel/pixel-samus-1500.webp 1500w" sizes="(min-width:900px) 22vw, 45vw" width="2268" height="2268" alt="Tatuagem pixel art colorida de Samus Aran com um Metroid, dos games Metroid" loading="eager" decoding="async">
+          </figure>
+          <figure class="frame f3" data-speed="0.1">
+            <span class="tag pix tag--m">Blackwork</span>
+            <img src="assets/images/portfolio/blackwork/blackwork-anubis-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-anubis-480.webp 480w, assets/images/portfolio/blackwork/blackwork-anubis-900.webp 900w, assets/images/portfolio/blackwork/blackwork-anubis-1500.webp 1500w" sizes="(min-width:900px) 24vw, 50vw" width="2240" height="2240" alt="Tatuagem blackwork de Anubis com detalhes egípcios e sombras profundas" loading="eager" decoding="async">
+          </figure>
+          <span class="spr hide-sm" data-s="heart" data-px="4" data-speed="-0.25" style="left:-3%;bottom:6%"></span>
+        </div>
+      </div>
+
+      <a class="scroll-cue hx" style="--i:9" href="#estilos" aria-label="Rolar para os estilos"><span class="pix">Scroll</span><i></i></a>
+    </section>
+
+    <!-- ================= FAIXA (marquee ligado ao scroll) ================= -->
+    <div class="band" aria-hidden="true">
+      <div class="band-row" data-dir="-1"><div class="band-in"><span>Geek</span><i>◆</i><span>Blackwork</span><i>◆</i><span>Pixel Tattoo</span><i>◆</i><span>Delicadas</span><i>◆</i><span>Anime</span><i>◆</i><span>Games</span><i>◆</i></div></div>
+      <div class="band-row band-row--b" data-dir="1"><div class="band-in"><span>Kate Ink</span><i>✦</i><span>Manaus</span><i>✦</i><span>Sua ideia na pele</span><i>✦</i><span>Kate Ink</span><i>✦</i><span>Manaus</span><i>✦</i><span>Sua ideia na pele</span><i>✦</i></div></div>
+    </div>
+
+    <!-- ================= ESTILOS ================= -->
+    <section class="sec sec--alt" id="estilos" data-spy-sec>
+      <div class="divider" data-div="drip" data-prev="#0a0a0c" aria-hidden="true"></div>
+      <div class="ghost" data-speed="-0.12" aria-hidden="true">GEEK</div>
+      <span class="spr hide-sm" data-s="pad" data-px="5" data-speed="0.2" data-rot="-0.02" style="right:4%;top:6%" aria-hidden="true"></span>
+      <span class="spr" data-s="coin" data-px="4" data-speed="-0.28" style="left:3%;top:30%" aria-hidden="true"></span>
+
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 01</span> / Estilos</p>
+          <h2 data-split>Quatro jeitos de eternizar o que você ama</h2>
+          <p class="lead" data-reveal="up" style="--d:150ms">Em Manaus, a Kate Ink Tattoo une tatuagem Geek, Blackwork, pixel art e traços delicados. Escolha um universo e veja os trabalhos reais da Kate.</p>
+        </header>
+
+        <div class="cards" data-stagger>
+          <article class="card card--geek" data-reveal="up">
+            <a class="card-link" href="#portfolio" data-filter-link="geek" aria-label="Ver trabalhos Geek / Anime / Games">
+              <div class="card-img"><img src="assets/images/portfolio/geek/geek-anime-chamas-900.webp" srcset="assets/images/portfolio/geek/geek-anime-chamas-480.webp 480w, assets/images/portfolio/geek/geek-anime-chamas-900.webp 900w, assets/images/portfolio/geek/geek-anime-chamas-1500.webp 1500w" sizes="(min-width:1100px) 290px, (min-width:700px) 45vw, 90vw" width="2268" height="2268" alt="Tatuagem geek de personagem de anime em preto e cinza com efeito de chamas" loading="lazy" decoding="async"><span class="card-scan" aria-hidden="true"></span></div>
+              <div class="card-body">
+                <span class="card-n pix">01</span>
+                <h3>Geek / Anime / Games</h3>
+                <p>Personagens, universos, mangás, games e referências da cultura pop.</p>
+                <span class="card-go">Ver trabalhos <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="card card--black" data-reveal="up">
+            <a class="card-link" href="#portfolio" data-filter-link="blackwork" aria-label="Ver trabalhos Blackwork">
+              <div class="card-img"><img src="assets/images/portfolio/blackwork/blackwork-corvo-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-corvo-480.webp 480w, assets/images/portfolio/blackwork/blackwork-corvo-900.webp 900w, assets/images/portfolio/blackwork/blackwork-corvo-1500.webp 1500w" sizes="(min-width:1100px) 290px, (min-width:700px) 45vw, 90vw" width="3072" height="4096" alt="Tatuagem blackwork de um corvo com símbolo geométrico, em alto contraste" loading="lazy" decoding="async"><span class="card-scan" aria-hidden="true"></span></div>
+              <div class="card-body">
+                <span class="card-n pix">02</span>
+                <h3>Blackwork</h3>
+                <p>Composições de alto contraste, áreas sólidas, sombras e impacto visual.</p>
+                <span class="card-go">Ver trabalhos <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="card card--fine" data-reveal="up">
+            <a class="card-link" href="#portfolio" data-filter-link="delicadas" aria-label="Ver trabalhos de tatuagens delicadas">
+              <div class="card-img"><img src="assets/images/portfolio/delicadas/delicada-cobra-peonias-900.webp" srcset="assets/images/portfolio/delicadas/delicada-cobra-peonias-480.webp 480w, assets/images/portfolio/delicadas/delicada-cobra-peonias-900.webp 900w, assets/images/portfolio/delicadas/delicada-cobra-peonias-1500.webp 1500w" sizes="(min-width:1100px) 290px, (min-width:700px) 45vw, 90vw" width="3905" height="3905" alt="Tatuagem delicada de uma cobra entrelaçada a peônias vermelhas, com traços finos" loading="lazy" decoding="async"><span class="card-scan" aria-hidden="true"></span></div>
+              <div class="card-body">
+                <span class="card-n pix">03</span>
+                <h3>Tatuagens delicadas</h3>
+                <p>Traços finos, desenhos minimalistas e detalhes sutis.</p>
+                <span class="card-go">Ver trabalhos <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+          <article class="card card--pixel" data-reveal="up">
+            <a class="card-link" href="#portfolio" data-filter-link="pixel" aria-label="Ver trabalhos Pixel Tattoo">
+              <div class="card-img"><img src="assets/images/portfolio/pixel/pixel-megaman-900.webp" srcset="assets/images/portfolio/pixel/pixel-megaman-480.webp 480w, assets/images/portfolio/pixel/pixel-megaman-900.webp 900w, assets/images/portfolio/pixel/pixel-megaman-979.webp 979w" sizes="(min-width:1100px) 290px, (min-width:700px) 45vw, 90vw" width="979" height="979" alt="Tatuagem pixel art colorida do Mega Man atirando, do game clássico" loading="lazy" decoding="async"><span class="card-scan" aria-hidden="true"></span></div>
+              <div class="card-body">
+                <span class="card-n pix">04</span>
+                <h3>Pixel Tattoo</h3>
+                <p>Tatuagens com estética pixelada, sprites e referências aos jogos retrô.</p>
+                <span class="card-go">Ver trabalhos <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFÓLIO ================= -->
+    <section class="sec" id="portfolio" data-spy-sec>
+      <div class="divider" data-div="stairs" data-prev="#111115" aria-hidden="true"></div>
+      <div class="ghost ghost--r" data-speed="0.12" aria-hidden="true">INK</div>
+      <span class="spr hide-sm" data-s="drop" data-px="5" data-speed="-0.2" style="left:2%;top:7%" aria-hidden="true"></span>
+      <span class="spr hide-sm" data-s="needle" data-px="5" data-speed="0.3" data-rot="0.04" style="right:3%;top:5%" aria-hidden="true"></span>
+
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 02</span> / Portfólio</p>
+          <h2 data-split>Trabalhos reais, pele de verdade</h2>
+          <p class="lead" data-reveal="up" style="--d:150ms">Fotos dos trabalhos da Kate. Filtre por estilo e toque em uma imagem para ampliar.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filtrar trabalhos por estilo" data-reveal="up">
+          <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">Todos <span class="chip-n" data-count="all"></span></button>
+          <button type="button" class="chip" data-filter="geek" aria-pressed="false">Geek / Anime <span class="chip-n" data-count="geek"></span></button>
+          <button type="button" class="chip" data-filter="blackwork" aria-pressed="false">Blackwork <span class="chip-n" data-count="blackwork"></span></button>
+          <button type="button" class="chip" data-filter="pixel" aria-pressed="false">Pixel Tattoo <span class="chip-n" data-count="pixel"></span></button>
+          <button type="button" class="chip" data-filter="delicadas" aria-pressed="false">Delicadas <span class="chip-n" data-count="delicadas"></span></button>
+          <button type="button" class="chip" data-filter="color" aria-pressed="false">Coloridas e outros <span class="chip-n" data-count="color"></span></button>
+        </div>
+        <p class="filter-desc" id="filterDesc" aria-live="polite">Todos os estilos: Geek, Blackwork, Pixel, delicadas e trabalhos coloridos.</p>
+
+        <ul class="works" id="works" aria-label="Galeria de tatuagens">
+          <li class="work" data-cats="geek" data-w="2268" data-h="2268" style="--ph:#463a32">
+            <button type="button" class="work-btn" aria-label="Ampliar: Kakashi (Naruto) em preto e cinza" data-full="assets/images/portfolio/geek/geek-kakashi-1500.webp" data-srcset="assets/images/portfolio/geek/geek-kakashi-480.webp 480w, assets/images/portfolio/geek/geek-kakashi-900.webp 900w, assets/images/portfolio/geek/geek-kakashi-1500.webp 1500w" data-caption="Kakashi (Naruto) em preto e cinza" data-alt="Tatuagem geek de Kakashi, do anime Naruto, em preto e cinza no antebraço" data-reveal="wipe">
+              <img src="assets/images/portfolio/geek/geek-kakashi-900.webp" srcset="assets/images/portfolio/geek/geek-kakashi-480.webp 480w, assets/images/portfolio/geek/geek-kakashi-900.webp 900w, assets/images/portfolio/geek/geek-kakashi-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2268" alt="Tatuagem geek de Kakashi, do anime Naruto, em preto e cinza no antebraço" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Geek</span><span class="work-title">Kakashi (Naruto) em preto e cinza</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="pixel color" data-w="2268" data-h="2268" style="--ph:#825c4c">
+            <button type="button" class="work-btn" aria-label="Ampliar: Samus Aran em pixel art" data-full="assets/images/portfolio/pixel/pixel-samus-1500.webp" data-srcset="assets/images/portfolio/pixel/pixel-samus-480.webp 480w, assets/images/portfolio/pixel/pixel-samus-900.webp 900w, assets/images/portfolio/pixel/pixel-samus-1500.webp 1500w" data-caption="Samus Aran em pixel art" data-alt="Tatuagem pixel art colorida de Samus Aran com um Metroid, dos games Metroid" data-reveal="wipe">
+              <img src="assets/images/portfolio/pixel/pixel-samus-900.webp" srcset="assets/images/portfolio/pixel/pixel-samus-480.webp 480w, assets/images/portfolio/pixel/pixel-samus-900.webp 900w, assets/images/portfolio/pixel/pixel-samus-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2268" alt="Tatuagem pixel art colorida de Samus Aran com um Metroid, dos games Metroid" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Pixel</span><span class="work-title">Samus Aran em pixel art</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork" data-w="2240" data-h="2240" style="--ph:#9d9996">
+            <button type="button" class="work-btn" aria-label="Ampliar: Anubis em blackwork" data-full="assets/images/portfolio/blackwork/blackwork-anubis-1500.webp" data-srcset="assets/images/portfolio/blackwork/blackwork-anubis-480.webp 480w, assets/images/portfolio/blackwork/blackwork-anubis-900.webp 900w, assets/images/portfolio/blackwork/blackwork-anubis-1500.webp 1500w" data-caption="Anubis em blackwork" data-alt="Tatuagem blackwork de Anubis com detalhes egípcios e sombras profundas" data-reveal="wipe">
+              <img src="assets/images/portfolio/blackwork/blackwork-anubis-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-anubis-480.webp 480w, assets/images/portfolio/blackwork/blackwork-anubis-900.webp 900w, assets/images/portfolio/blackwork/blackwork-anubis-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2240" height="2240" alt="Tatuagem blackwork de Anubis com detalhes egípcios e sombras profundas" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Anubis em blackwork</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="delicadas color" data-w="3905" data-h="3905" style="--ph:#97746a">
+            <button type="button" class="work-btn" aria-label="Ampliar: Cobra e peônias" data-full="assets/images/portfolio/delicadas/delicada-cobra-peonias-1500.webp" data-srcset="assets/images/portfolio/delicadas/delicada-cobra-peonias-480.webp 480w, assets/images/portfolio/delicadas/delicada-cobra-peonias-900.webp 900w, assets/images/portfolio/delicadas/delicada-cobra-peonias-1500.webp 1500w" data-caption="Cobra e peônias" data-alt="Tatuagem delicada de uma cobra entrelaçada a peônias vermelhas, com traços finos" data-reveal="wipe">
+              <img src="assets/images/portfolio/delicadas/delicada-cobra-peonias-900.webp" srcset="assets/images/portfolio/delicadas/delicada-cobra-peonias-480.webp 480w, assets/images/portfolio/delicadas/delicada-cobra-peonias-900.webp 900w, assets/images/portfolio/delicadas/delicada-cobra-peonias-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="3905" height="3905" alt="Tatuagem delicada de uma cobra entrelaçada a peônias vermelhas, com traços finos" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Delicada</span><span class="work-title">Cobra e peônias</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="geek" data-w="720" data-h="1280" style="--ph:#41281f">
+            <button type="button" class="work-btn" aria-label="Ampliar: Inosuke (Demon Slayer)" data-full="assets/images/portfolio/geek/geek-inosuke-720.webp" data-srcset="assets/images/portfolio/geek/geek-inosuke-480.webp 480w, assets/images/portfolio/geek/geek-inosuke-720.webp 720w" data-caption="Inosuke (Demon Slayer)" data-alt="Tatuagem geek de Inosuke, do anime Demon Slayer, em preto e cinza" data-reveal="wipe">
+              <img src="assets/images/portfolio/geek/geek-inosuke-720.webp" srcset="assets/images/portfolio/geek/geek-inosuke-480.webp 480w, assets/images/portfolio/geek/geek-inosuke-720.webp 720w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="720" height="1280" alt="Tatuagem geek de Inosuke, do anime Demon Slayer, em preto e cinza" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Geek</span><span class="work-title">Inosuke (Demon Slayer)</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="pixel color" data-w="979" data-h="979" style="--ph:#5b3a2d">
+            <button type="button" class="work-btn" aria-label="Ampliar: Mega Man em pixel art" data-full="assets/images/portfolio/pixel/pixel-megaman-979.webp" data-srcset="assets/images/portfolio/pixel/pixel-megaman-480.webp 480w, assets/images/portfolio/pixel/pixel-megaman-900.webp 900w, assets/images/portfolio/pixel/pixel-megaman-979.webp 979w" data-caption="Mega Man em pixel art" data-alt="Tatuagem pixel art colorida do Mega Man atirando, do game clássico" data-reveal="wipe">
+              <img src="assets/images/portfolio/pixel/pixel-megaman-900.webp" srcset="assets/images/portfolio/pixel/pixel-megaman-480.webp 480w, assets/images/portfolio/pixel/pixel-megaman-900.webp 900w, assets/images/portfolio/pixel/pixel-megaman-979.webp 979w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="979" height="979" alt="Tatuagem pixel art colorida do Mega Man atirando, do game clássico" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Pixel</span><span class="work-title">Mega Man em pixel art</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork" data-w="2268" data-h="2835" style="--ph:#77625b">
+            <button type="button" class="work-btn" aria-label="Ampliar: Cavaleira em blackwork" data-full="assets/images/portfolio/blackwork/blackwork-cavaleira-1500.webp" data-srcset="assets/images/portfolio/blackwork/blackwork-cavaleira-480.webp 480w, assets/images/portfolio/blackwork/blackwork-cavaleira-900.webp 900w, assets/images/portfolio/blackwork/blackwork-cavaleira-1500.webp 1500w" data-caption="Cavaleira em blackwork" data-alt="Tatuagem blackwork de uma mulher com elmo, com sombras e estrelas" data-reveal="wipe">
+              <img src="assets/images/portfolio/blackwork/blackwork-cavaleira-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-cavaleira-480.webp 480w, assets/images/portfolio/blackwork/blackwork-cavaleira-900.webp 900w, assets/images/portfolio/blackwork/blackwork-cavaleira-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2835" alt="Tatuagem blackwork de uma mulher com elmo, com sombras e estrelas" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Cavaleira em blackwork</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="geek" data-w="2268" data-h="2268" style="--ph:#806a60">
+            <button type="button" class="work-btn" aria-label="Ampliar: Personagem de anime com chamas" data-full="assets/images/portfolio/geek/geek-anime-chamas-1500.webp" data-srcset="assets/images/portfolio/geek/geek-anime-chamas-480.webp 480w, assets/images/portfolio/geek/geek-anime-chamas-900.webp 900w, assets/images/portfolio/geek/geek-anime-chamas-1500.webp 1500w" data-caption="Personagem de anime com chamas" data-alt="Tatuagem geek de personagem de anime em preto e cinza com efeito de chamas" data-reveal="wipe">
+              <img src="assets/images/portfolio/geek/geek-anime-chamas-900.webp" srcset="assets/images/portfolio/geek/geek-anime-chamas-480.webp 480w, assets/images/portfolio/geek/geek-anime-chamas-900.webp 900w, assets/images/portfolio/geek/geek-anime-chamas-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2268" alt="Tatuagem geek de personagem de anime em preto e cinza com efeito de chamas" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Geek</span><span class="work-title">Personagem de anime com chamas</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork color" data-w="2268" data-h="2268" style="--ph:#54453a">
+            <button type="button" class="work-btn" aria-label="Ampliar: Dragão e caveira" data-full="assets/images/portfolio/outros/outros-dragao-caveira-1500.webp" data-srcset="assets/images/portfolio/outros/outros-dragao-caveira-480.webp 480w, assets/images/portfolio/outros/outros-dragao-caveira-900.webp 900w, assets/images/portfolio/outros/outros-dragao-caveira-1500.webp 1500w" data-caption="Dragão e caveira" data-alt="Tatuagem de dragão e caveira em preto e cinza com detalhes em vermelho" data-reveal="wipe">
+              <img src="assets/images/portfolio/outros/outros-dragao-caveira-900.webp" srcset="assets/images/portfolio/outros/outros-dragao-caveira-480.webp 480w, assets/images/portfolio/outros/outros-dragao-caveira-900.webp 900w, assets/images/portfolio/outros/outros-dragao-caveira-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2268" alt="Tatuagem de dragão e caveira em preto e cinza com detalhes em vermelho" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Dragão e caveira</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="pixel color" data-w="1254" data-h="1254" style="--ph:#5c4436">
+            <button type="button" class="work-btn" aria-label="Ampliar: Link em pixel art" data-full="assets/images/portfolio/pixel/pixel-link-1254.webp" data-srcset="assets/images/portfolio/pixel/pixel-link-480.webp 480w, assets/images/portfolio/pixel/pixel-link-900.webp 900w, assets/images/portfolio/pixel/pixel-link-1254.webp 1254w" data-caption="Link em pixel art" data-alt="Tatuagem pixel art colorida de Link, da série The Legend of Zelda" data-reveal="wipe">
+              <img src="assets/images/portfolio/pixel/pixel-link-900.webp" srcset="assets/images/portfolio/pixel/pixel-link-480.webp 480w, assets/images/portfolio/pixel/pixel-link-900.webp 900w, assets/images/portfolio/pixel/pixel-link-1254.webp 1254w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="1254" height="1254" alt="Tatuagem pixel art colorida de Link, da série The Legend of Zelda" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Pixel</span><span class="work-title">Link em pixel art</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork" data-w="3072" data-h="4096" style="--ph:#564946">
+            <button type="button" class="work-btn" aria-label="Ampliar: Corvo e símbolo geométrico" data-full="assets/images/portfolio/blackwork/blackwork-corvo-1500.webp" data-srcset="assets/images/portfolio/blackwork/blackwork-corvo-480.webp 480w, assets/images/portfolio/blackwork/blackwork-corvo-900.webp 900w, assets/images/portfolio/blackwork/blackwork-corvo-1500.webp 1500w" data-caption="Corvo e símbolo geométrico" data-alt="Tatuagem blackwork de um corvo com símbolo geométrico, em alto contraste" data-reveal="wipe">
+              <img src="assets/images/portfolio/blackwork/blackwork-corvo-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-corvo-480.webp 480w, assets/images/portfolio/blackwork/blackwork-corvo-900.webp 900w, assets/images/portfolio/blackwork/blackwork-corvo-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="3072" height="4096" alt="Tatuagem blackwork de um corvo com símbolo geométrico, em alto contraste" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Corvo e símbolo geométrico</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="geek" data-w="2811" data-h="2811" style="--ph:#b9aaa0">
+            <button type="button" class="work-btn" aria-label="Ampliar: Dupla de anime em preto e cinza" data-full="assets/images/portfolio/geek/geek-anime-dupla-1500.webp" data-srcset="assets/images/portfolio/geek/geek-anime-dupla-480.webp 480w, assets/images/portfolio/geek/geek-anime-dupla-900.webp 900w, assets/images/portfolio/geek/geek-anime-dupla-1500.webp 1500w" data-caption="Dupla de anime em preto e cinza" data-alt="Tatuagem geek com dois personagens de anime em preto e cinza no antebraço" data-reveal="wipe">
+              <img src="assets/images/portfolio/geek/geek-anime-dupla-900.webp" srcset="assets/images/portfolio/geek/geek-anime-dupla-480.webp 480w, assets/images/portfolio/geek/geek-anime-dupla-900.webp 900w, assets/images/portfolio/geek/geek-anime-dupla-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2811" height="2811" alt="Tatuagem geek com dois personagens de anime em preto e cinza no antebraço" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Geek</span><span class="work-title">Dupla de anime em preto e cinza</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="pixel color" data-w="3813" data-h="4096" style="--ph:#ae9c8c">
+            <button type="button" class="work-btn" aria-label="Ampliar: Guerreiro em pixel art" data-full="assets/images/portfolio/pixel/pixel-guerreiro-sapo-1500.webp" data-srcset="assets/images/portfolio/pixel/pixel-guerreiro-sapo-480.webp 480w, assets/images/portfolio/pixel/pixel-guerreiro-sapo-900.webp 900w, assets/images/portfolio/pixel/pixel-guerreiro-sapo-1500.webp 1500w" data-caption="Guerreiro em pixel art" data-alt="Tatuagem pixel art colorida de um guerreiro verde com espada" data-reveal="wipe">
+              <img src="assets/images/portfolio/pixel/pixel-guerreiro-sapo-900.webp" srcset="assets/images/portfolio/pixel/pixel-guerreiro-sapo-480.webp 480w, assets/images/portfolio/pixel/pixel-guerreiro-sapo-900.webp 900w, assets/images/portfolio/pixel/pixel-guerreiro-sapo-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="3813" height="4096" alt="Tatuagem pixel art colorida de um guerreiro verde com espada" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Pixel</span><span class="work-title">Guerreiro em pixel art</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork" data-w="2268" data-h="2268" style="--ph:#4d3e37">
+            <button type="button" class="work-btn" aria-label="Ampliar: Retrato e estrela em blackwork" data-full="assets/images/portfolio/blackwork/blackwork-mulher-estrela-1500.webp" data-srcset="assets/images/portfolio/blackwork/blackwork-mulher-estrela-480.webp 480w, assets/images/portfolio/blackwork/blackwork-mulher-estrela-900.webp 900w, assets/images/portfolio/blackwork/blackwork-mulher-estrela-1500.webp 1500w" data-caption="Retrato e estrela em blackwork" data-alt="Tatuagem blackwork de retrato feminino com uma estrela de luz" data-reveal="wipe">
+              <img src="assets/images/portfolio/blackwork/blackwork-mulher-estrela-900.webp" srcset="assets/images/portfolio/blackwork/blackwork-mulher-estrela-480.webp 480w, assets/images/portfolio/blackwork/blackwork-mulher-estrela-900.webp 900w, assets/images/portfolio/blackwork/blackwork-mulher-estrela-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="2268" height="2268" alt="Tatuagem blackwork de retrato feminino com uma estrela de luz" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Retrato e estrela em blackwork</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="geek" data-w="1170" data-h="2080" style="--ph:#442e24">
+            <button type="button" class="work-btn" aria-label="Ampliar: Anime: retrato em preto e cinza" data-full="assets/images/portfolio/geek/geek-anime-retrato-1170.webp" data-srcset="assets/images/portfolio/geek/geek-anime-retrato-480.webp 480w, assets/images/portfolio/geek/geek-anime-retrato-900.webp 900w, assets/images/portfolio/geek/geek-anime-retrato-1170.webp 1170w" data-caption="Anime: retrato em preto e cinza" data-alt="Tatuagem geek de personagens de anime em preto e cinza, com sombreado suave" data-reveal="wipe">
+              <img src="assets/images/portfolio/geek/geek-anime-retrato-900.webp" srcset="assets/images/portfolio/geek/geek-anime-retrato-480.webp 480w, assets/images/portfolio/geek/geek-anime-retrato-900.webp 900w, assets/images/portfolio/geek/geek-anime-retrato-1170.webp 1170w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="1170" height="2080" alt="Tatuagem geek de personagens de anime em preto e cinza, com sombreado suave" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Geek</span><span class="work-title">Anime: retrato em preto e cinza</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="color" data-w="1508" data-h="2010" style="--ph:#6d554a">
+            <button type="button" class="work-btn" aria-label="Ampliar: Preto com chamas vermelhas" data-full="assets/images/portfolio/outros/outros-chamas-vermelhas-1500.webp" data-srcset="assets/images/portfolio/outros/outros-chamas-vermelhas-480.webp 480w, assets/images/portfolio/outros/outros-chamas-vermelhas-900.webp 900w, assets/images/portfolio/outros/outros-chamas-vermelhas-1500.webp 1500w" data-caption="Preto com chamas vermelhas" data-alt="Tatuagem em preto com chamas e detalhes em vermelho" data-reveal="wipe">
+              <img src="assets/images/portfolio/outros/outros-chamas-vermelhas-900.webp" srcset="assets/images/portfolio/outros/outros-chamas-vermelhas-480.webp 480w, assets/images/portfolio/outros/outros-chamas-vermelhas-900.webp 900w, assets/images/portfolio/outros/outros-chamas-vermelhas-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="1508" height="2010" alt="Tatuagem em preto com chamas e detalhes em vermelho" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Colorida</span><span class="work-title">Preto com chamas vermelhas</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="pixel color" data-w="4096" data-h="4096" style="--ph:#382921">
+            <button type="button" class="work-btn" aria-label="Ampliar: Pixel art preto e vermelho" data-full="assets/images/portfolio/pixel/pixel-personagem-vermelho-1500.webp" data-srcset="assets/images/portfolio/pixel/pixel-personagem-vermelho-480.webp 480w, assets/images/portfolio/pixel/pixel-personagem-vermelho-900.webp 900w, assets/images/portfolio/pixel/pixel-personagem-vermelho-1500.webp 1500w" data-caption="Pixel art preto e vermelho" data-alt="Tatuagem pixel art de um personagem em preto, branco e vermelho" data-reveal="wipe">
+              <img src="assets/images/portfolio/pixel/pixel-personagem-vermelho-900.webp" srcset="assets/images/portfolio/pixel/pixel-personagem-vermelho-480.webp 480w, assets/images/portfolio/pixel/pixel-personagem-vermelho-900.webp 900w, assets/images/portfolio/pixel/pixel-personagem-vermelho-1500.webp 1500w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="4096" height="4096" alt="Tatuagem pixel art de um personagem em preto, branco e vermelho" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Pixel</span><span class="work-title">Pixel art preto e vermelho</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="delicadas blackwork" data-w="720" data-h="960" style="--ph:#463c39">
+            <button type="button" class="work-btn" aria-label="Ampliar: Linhas fluidas nas costas" data-full="assets/images/portfolio/delicadas/delicada-costas-fluida-720.webp" data-srcset="assets/images/portfolio/delicadas/delicada-costas-fluida-480.webp 480w, assets/images/portfolio/delicadas/delicada-costas-fluida-720.webp 720w" data-caption="Linhas fluidas nas costas" data-alt="Tatuagem de linhas fluidas e delicadas nas costas, em preto" data-reveal="wipe">
+              <img src="assets/images/portfolio/delicadas/delicada-costas-fluida-720.webp" srcset="assets/images/portfolio/delicadas/delicada-costas-fluida-480.webp 480w, assets/images/portfolio/delicadas/delicada-costas-fluida-720.webp 720w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="720" height="960" alt="Tatuagem de linhas fluidas e delicadas nas costas, em preto" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Linhas fluidas nas costas</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="work" data-cats="blackwork" data-w="720" data-h="960" style="--ph:#181818">
+            <button type="button" class="work-btn" aria-label="Ampliar: Retrato com máscara" data-full="assets/images/portfolio/blackwork/blackwork-mulher-mascara-720.webp" data-srcset="assets/images/portfolio/blackwork/blackwork-mulher-mascara-480.webp 480w, assets/images/portfolio/blackwork/blackwork-mulher-mascara-720.webp 720w" data-caption="Retrato com máscara" data-alt="Tatuagem blackwork em preto e cinza de rosto feminino com máscara" data-reveal="wipe">
+              <img src="assets/images/portfolio/blackwork/blackwork-mulher-mascara-720.webp" srcset="assets/images/portfolio/blackwork/blackwork-mulher-mascara-480.webp 480w, assets/images/portfolio/blackwork/blackwork-mulher-mascara-720.webp 720w" sizes="(min-width:1100px) 300px, (min-width:720px) 33vw, 50vw" width="720" height="960" alt="Tatuagem blackwork em preto e cinza de rosto feminino com máscara" loading="lazy" decoding="async">
+              <span class="work-cap"><span class="work-tag pix">Blackwork</span><span class="work-title">Retrato com máscara</span></span>
+              <span class="work-zoom pix" aria-hidden="true">+</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="works-cta" data-reveal="up">
+          <p>Tem uma ideia parecida? Mande suas referências para a Kate.</p>
+          <a class="btn" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Pedir orçamento <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="sec sec--alt" id="sobre" data-spy-sec>
+      <div class="divider" data-div="drip" data-prev="#0a0a0c" aria-hidden="true"></div>
+      <div class="ghost" data-speed="-0.1" aria-hidden="true">KATE</div>
+      <span class="spr" data-s="flower" data-px="4" data-speed="-0.25" style="right:6%;bottom:8%" aria-hidden="true"></span>
+
+      <div class="wrap about">
+        <div class="about-media" data-reveal="left">
+          <div class="about-frame brackets">
+            <img src="assets/images/about/kate-barbosa-800.webp" srcset="assets/images/about/kate-barbosa-480.webp 480w, assets/images/about/kate-barbosa-800.webp 800w, assets/images/about/kate-barbosa-1085.webp 1085w" sizes="(min-width:900px) 40vw, 90vw" width="1085" height="1450" alt="Kate Barbosa, tatuadora da Kate Ink Tattoo, no estúdio" loading="lazy" decoding="async">
+            <span class="tag pix tag--m">Kate Barbosa</span>
+          </div>
+          <svg class="mandala mandala--s" data-rot="-0.05" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <circle cx="200" cy="200" r="190" stroke-dasharray="2 8"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="100" stroke-dasharray="1 6"/>
+            <path d="M200 10v380M10 200h380M65 65l270 270M335 65L65 335"/>
+          </svg>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 03</span> / Sobre a Kate</p>
+          <h2 data-split>Olá! Eu sou a Kate Barbosa</h2>
+          <div class="prose" data-stagger>
+            <p data-reveal="up">Tenho 26 anos e sou a mente (e as mãos) por trás da Kate Ink. A tatuagem vai muito além da estética: é uma forma de eternizar momentos, paixões e a nossa própria identidade.</p>
+            <p data-reveal="up">Sou especialista em traços Geek, no impacto do Blackwork e na sutileza das tatuagens delicadas. Seja para homenagear seu personagem favorito ou para aquele detalhe minimalista e cheio de significado, meu objetivo é criar uma peça única que você tenha orgulho de carregar.</p>
+            <p class="prose-hl" data-reveal="up">Vamos tirar sua ideia do papel?</p>
+          </div>
+          <ul class="skills" data-stagger aria-label="Especialidades">
+            <li data-reveal="zoom"><span class="spr-i" data-s="pad" data-px="3" aria-hidden="true"></span> Geek</li>
+            <li data-reveal="zoom"><span class="spr-i" data-s="drop" data-px="3" aria-hidden="true"></span> Blackwork</li>
+            <li data-reveal="zoom"><span class="spr-i" data-s="flower" data-px="3" aria-hidden="true"></span> Delicadas</li>
+          </ul>
+          <a class="btn" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-reveal="up" data-burst>Falar com a Kate <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMO AGENDAR ================= -->
+    <section class="sec" id="processo" data-spy-sec>
+      <div class="divider" data-div="stairs" data-prev="#111115" aria-hidden="true"></div>
+      <span class="spr hide-sm" data-s="ghost" data-px="5" data-speed="0.25" style="left:3%;top:8%" aria-hidden="true"></span>
+
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 04</span> / Como agendar</p>
+          <h2 data-split>Sua missão: tirar a ideia do papel</h2>
+          <p class="lead" data-reveal="up" style="--d:150ms">Do primeiro “oi” ao dia da sessão, em quatro passos simples.</p>
+        </header>
+
+        <ol class="steps" id="steps">
+          <li class="step" data-reveal="up">
+            <span class="step-n pix">01</span>
+            <h3>Envie sua ideia</h3>
+            <p>Mande suas referências, personagens, símbolos ou o que você imagina para a sua tattoo.</p>
+          </li>
+          <li class="step" data-reveal="up">
+            <span class="step-n pix">02</span>
+            <h3>Detalhe o projeto</h3>
+            <p>Conte o estilo desejado, o tamanho aproximado e o local do corpo.</p>
+          </li>
+          <li class="step" data-reveal="up">
+            <span class="step-n pix">03</span>
+            <h3>Alinhe com a Kate</h3>
+            <p>Converse com a Kate para alinhar o projeto e solicitar o seu orçamento.</p>
+          </li>
+          <li class="step" data-reveal="up">
+            <span class="step-n pix">04</span>
+            <h3>Agende sua sessão</h3>
+            <p>Combine a disponibilidade e feche o agendamento da sua sessão.</p>
+          </li>
+        </ol>
+
+        <div class="center" data-reveal="up">
+          <a class="btn" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Começar pelo WhatsApp <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AVALIAÇÕES ================= -->
+    <section class="sec sec--alt" id="avaliacoes" data-spy-sec>
+      <div class="divider" data-div="drip" data-prev="#0a0a0c" aria-hidden="true"></div>
+      <div class="ghost ghost--r" data-speed="0.1" aria-hidden="true">GG</div>
+
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 05</span> / Avaliações</p>
+          <h2 data-split>Quem tatuou, recomenda</h2>
+          <p class="lead" data-reveal="up" style="--d:150ms"><strong>15 avaliações no Google.</strong> Veja alguns comentários de clientes:</p>
+        </header>
+
+        <div class="reviews" data-stagger>
+          <figure class="review" data-reveal="up">
+            <span class="q pix" aria-hidden="true">“</span>
+            <blockquote><p>Dificilmente acharia outro profissional com o custo benefício tão bom.</p></blockquote>
+            <figcaption>Carlos Santos</figcaption>
+          </figure>
+          <figure class="review" data-reveal="up">
+            <span class="q pix" aria-hidden="true">“</span>
+            <blockquote><p>Minha primeira tattoo e não imaginava que minha experiência seria tão perfeita.</p></blockquote>
+            <figcaption>Vinicius Pierre</figcaption>
+          </figure>
+          <figure class="review" data-reveal="up">
+            <span class="q pix" aria-hidden="true">“</span>
+            <blockquote><p>Atendimento excelente, ambiente confortável e tranquilo!</p></blockquote>
+            <figcaption>rosie</figcaption>
+          </figure>
+        </div>
+
+        <div class="center" data-reveal="up">
+          <a class="btn btn--ghost" href="https://www.google.com/search?q=Kate+Ink+Tattoo+Manaus+avalia%C3%A7%C3%B5es" target="_blank" rel="noopener noreferrer">Ver avaliações no Google <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="sec" id="contato" data-spy-sec>
+      <div class="divider" data-div="stairs" data-prev="#111115" aria-hidden="true"></div>
+      <span class="spr hide-sm" data-s="heart" data-px="4" data-speed="-0.2" style="right:4%;top:8%" aria-hidden="true"></span>
+
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal="up"><span class="pix">Fase 06</span> / Contato</p>
+          <h2 data-split>Onde me encontrar</h2>
+        </header>
+
+        <div class="contact">
+          <div class="contact-info" data-reveal="left">
+            <h3 class="contact-name">Kate Ink Tattoo</h3>
+            <address>
+              <p><span class="pix lbl">Endereço</span>Av. Pedro Teixeira, 351 – Dom Pedro<br>Manaus – AM, 69040-000</p>
+              <p><span class="pix lbl">WhatsApp / telefone</span><a href="tel:+5592992098551">(92) 99209-8551</a></p>
+              <p><span class="pix lbl">Instagram</span><a href="https://www.instagram.com/kateb.ink/" target="_blank" rel="noopener noreferrer">@kateb.ink</a></p>
+            </address>
+            <div class="contact-btns">
+              <a class="btn" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Chamar no WhatsApp</a>
+              <a class="btn btn--ghost" href="https://www.instagram.com/kateb.ink/" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
+              <a class="btn btn--ghost btn--c" href="https://www.google.com/maps/dir//Kate+Ink+Tattoo,+Av.+Pedro+Teixeira,+351+-+Dom+Pedro,+Manaus+-+AM,+69040-000/@-3.04012,-59.9681458,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x926c11151850c419:0xd5375969aa0b38b0!2m2!1d-60.0414623!2d-3.0893882?hl=pt-BR" target="_blank" rel="noopener noreferrer">Traçar rota no Maps</a>
+            </div>
+          </div>
+
+          <a class="mapcard brackets" href="https://www.google.com/maps/dir//Kate+Ink+Tattoo,+Av.+Pedro+Teixeira,+351+-+Dom+Pedro,+Manaus+-+AM,+69040-000/@-3.04012,-59.9681458,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x926c11151850c419:0xd5375969aa0b38b0!2m2!1d-60.0414623!2d-3.0893882?hl=pt-BR" target="_blank" rel="noopener noreferrer" data-reveal="right" aria-label="Abrir rota até a Kate Ink Tattoo no Google Maps">
+            <span class="map-grid" aria-hidden="true"></span>
+            <span class="map-road map-road--a" aria-hidden="true"></span>
+            <span class="map-road map-road--b" aria-hidden="true"></span>
+            <span class="map-road map-road--c" aria-hidden="true"></span>
+            <span class="map-pin" aria-hidden="true"><span class="spr-i" data-s="heart" data-px="6"></span></span>
+            <span class="map-label"><b class="pix">Manaus – AM</b>Av. Pedro Teixeira, 351<br>Dom Pedro</span>
+            <span class="map-go pix">Abrir rota ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA FINAL ================= -->
+    <section class="cta" id="orcamento" data-spy-sec>
+      <div class="divider" data-div="drip" data-prev="#0a0a0c" aria-hidden="true"></div>
+      <div class="px-field px-field--cta" id="pxField2" aria-hidden="true"></div>
+      <span class="spr hide-sm" data-s="sword" data-px="6" data-speed="-0.2" data-rot="0.03" style="left:6%;top:22%" aria-hidden="true"></span>
+      <span class="spr hide-sm" data-s="skull" data-px="5" data-speed="0.25" style="right:7%;top:50%" aria-hidden="true"></span>
+      <div class="wrap cta-in">
+        <p class="eyebrow" data-reveal="up"><span class="pix">Fase final</span> / Seu orçamento</p>
+        <h2 data-split>Transforme sua ideia em tatuagem</h2>
+        <p class="lead" data-reveal="up" style="--d:150ms">Conte para a Kate o que você quer carregar na pele. Ela responde pelo WhatsApp.</p>
+        <div class="cta-btns" data-reveal="up" style="--d:250ms">
+          <a class="btn btn--lg" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" data-burst>Solicitar orçamento no WhatsApp <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="https://www.instagram.com/kateb.ink/" target="_blank" rel="noopener noreferrer">@kateb.ink</a>
+        </div>
+        <p class="cta-addr" data-reveal="up" style="--d:350ms">Av. Pedro Teixeira, 351 – Dom Pedro, Manaus – AM</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#inicio" aria-label="Kate Ink Tattoo — voltar ao topo">
+          <span class="logo-spr" data-s="heart" data-px="3" aria-hidden="true"></span>
+          <span class="logo-txt"><b>KATE</b><i>INK</i></span>
+          <small>Tattoo</small>
+        </a>
+        <p>Tatuagens Geek, Blackwork e delicadas em Manaus – AM.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <p class="foot-title pix">Navegação</p>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#estilos">Estilos</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#sobre">Sobre a Kate</a></li>
+          <li><a href="#processo">Como agendar</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="foot-title pix">Contato</p>
+        <ul>
+          <li><a href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer">WhatsApp (92) 99209-8551</a></li>
+          <li><a href="https://www.instagram.com/kateb.ink/" target="_blank" rel="noopener noreferrer">Instagram @kateb.ink</a></li>
+          <li><a href="https://www.google.com/maps/dir//Kate+Ink+Tattoo,+Av.+Pedro+Teixeira,+351+-+Dom+Pedro,+Manaus+-+AM,+69040-000/@-3.04012,-59.9681458,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x926c11151850c419:0xd5375969aa0b38b0!2m2!1d-60.0414623!2d-3.0893882?hl=pt-BR" target="_blank" rel="noopener noreferrer">Como chegar (Google Maps)</a></li>
+          <li>Av. Pedro Teixeira, 351 – Dom Pedro<br>Manaus – AM, 69040-000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot-base">
+      <p>© <span id="year">2026</span> Kate Ink Tattoo. Todos os direitos reservados.</p>
+      <p class="pix">Game on · Ink forever</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a class="wa-float" id="waFloat" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer" aria-label="Chamar a Kate no WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3C8.84 3 3.02 8.8 3.02 15.95c0 2.28.6 4.5 1.74 6.46L3 29l6.77-1.73a13 13 0 0 0 6.25 1.6h.01c7.17 0 13-5.8 13-12.95C29.03 8.8 23.2 3 16.02 3Zm0 23.7h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.23-4.02 1.03 1.07-3.9-.26-.4a10.7 10.7 0 0 1-1.65-5.74c0-5.93 4.84-10.75 10.78-10.75 5.95 0 10.79 4.82 10.79 10.75 0 5.93-4.84 10.74-10.8 10.74Zm5.92-8.05c-.32-.16-1.92-.94-2.22-1.05-.3-.1-.51-.16-.73.17-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6-.96-.85-1.6-1.9-1.8-2.22-.18-.32-.02-.5.14-.66.15-.14.33-.38.5-.57.16-.19.2-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.7 0 1.6 1.16 3.13 1.32 3.35.16.21 2.28 3.45 5.5 4.84.77.33 1.37.53 1.84.68.77.24 1.47.2 2.03.12.62-.1 1.92-.78 2.19-1.54.27-.75.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg>
+    <span class="wa-lbl">Orçamento</span>
+  </a>
+
+  <!-- Visualização ampliada -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visualização ampliada do trabalho" hidden>
+    <div class="lb-backdrop" data-lb-close></div>
+    <button type="button" class="lb-btn lb-close" data-lb-close aria-label="Fechar">✕</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Trabalho anterior">‹</button>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Próximo trabalho">›</button>
+    <figure class="lb-fig">
+      <div class="lb-stage"><img id="lbImg" alt="" decoding="async"></div>
+      <figcaption>
+        <span class="lb-count pix" id="lbCount"></span>
+        <span class="lb-cap" id="lbCap"></span>
+        <a class="btn btn--sm" id="lbWa" href="https://wa.me/5592992098551?text=Ol%C3%A1%2C%20Kate%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20uma%20tatuagem." target="_blank" rel="noopener noreferrer">Quero uma tattoo assim</a>
+      </figcaption>
+    </figure>
+  </div>
+
+  <noscript><style>.intro{display:none!important}</style></noscript>
+  <script src="assets/js/sprites.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
